@@ -99,6 +99,15 @@ Two pages the agents built from one Arabic sentence each, with no look described
 
 ## Questions
 
+**How do I get a project manager agent in Claude Code?**
+Install the plugin with the two commands above, then run `claude --agent avenor:manager`. That session is the manager, and it calls the other members when the work needs them.
+
+**Can the manager reject my plan?**
+Yes. It says what is wrong, why, and what it would do instead. If the plan is costly to undo, such as one that risks data, money or security, it stops and waits for you. The final decision is always yours.
+
+**Who checks the work?**
+The manager checks what each member hands back. The reviewer then reads and tests significant changes, and has no editing tools, so it reports problems and does not quietly fix them.
+
 **How is this different from a collection of subagents?**
 Collections give you many separate agents, and you choose which one to call. AVENOR is seven members with one shared set of rules. You talk to the manager, who chooses the member, checks the result and sends weak work back.
 
