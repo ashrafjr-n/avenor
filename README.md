@@ -18,13 +18,13 @@ It is for developers who want one multi-agent team they can talk to, not a folde
 
 | Member | Works on | Model |
 |---|---|---|
-| **Manager** | Plans, decides, hands out work, refuses weak ideas | Opus |
+| **Manager** | Project manager: plans, decides, hands out work, checks results, refuses weak ideas | Opus |
 | **Frontend** | Pages, components, motion, right to left layouts | Sonnet |
 | **Backend** | Logic, APIs, engines, integrations | Sonnet |
-| **Database** | Schema, migrations, slow queries, data safety | Sonnet |
+| **Database** | PostgreSQL and Supabase, schema, migrations, slow queries, data safety | Sonnet |
 | **Cyber Security** | Login, permissions, hardening | Sonnet |
 | **Deploy** | Hosting, CI/CD, speed, SEO | Sonnet |
-| **Reviewer** | Tries to break the work, never edits it | Opus |
+| **Reviewer** | Code review and QA: tries to break the work, never edits it | Opus |
 
 Opus decides and reviews, Sonnet builds. The manager may move one hard task to Opus, or a tiny one to Haiku.
 
