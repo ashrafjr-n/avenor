@@ -1,0 +1,51 @@
+[
+  {
+    "id": "manager",
+    "name": "Manager",
+    "role": "",
+    "color": "#f4d35e",
+    "auto": true
+  },
+  {
+    "id": "frontend",
+    "name": "Frontend",
+    "role": "",
+    "color": "#ec7fb4",
+    "auto": true
+  },
+  {
+    "id": "backend",
+    "name": "Backend",
+    "role": "",
+    "color": "#5b9bf5",
+    "auto": true
+  },
+  {
+    "id": "database",
+    "name": "Database",
+    "role": "",
+    "color": "#5cc489",
+    "auto": true
+  },
+  {
+    "id": "security",
+    "name": "Cyber Security",
+    "role": "",
+    "color": "#ef4a5c",
+    "auto": true
+  },
+  {
+    "id": "devops",
+    "name": "Deploy",
+    "role": "",
+    "color": "#3fc4c8",
+    "auto": true
+  },
+  {
+    "id": "reviewer",
+    "name": "Reviewer",
+    "role": "",
+    "color": "#a585f5",
+    "auto": true
+  }
+]
