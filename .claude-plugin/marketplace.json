@@ -1,0 +1,14 @@
+{
+  "name": "ashrafjr-n",
+  "description": "Claude Code plugins by ashrafjr-n.",
+  "owner": {
+    "name": "ashrafjr-n"
+  },
+  "plugins": [
+    {
+      "name": "avenor",
+      "source": "./",
+      "description": "A team of Claude agents for software work: a manager who can say no, five specialists and an independent reviewer."
+    }
+  ]
+}
