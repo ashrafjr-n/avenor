@@ -8,7 +8,7 @@
     {
       "name": "avenor",
       "source": "./",
-      "description": "A team of Claude agents for software work: a manager who can say no, five specialists and an independent reviewer."
+      "description": "A Claude Code agent team led by a project manager who plans, delegates and can refuse a bad plan, with frontend, backend, database, security and deploy specialists and an independent reviewer."
     }
   ]
 }
