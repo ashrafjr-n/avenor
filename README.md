@@ -4,9 +4,9 @@
 
 ![AVENOR, a Claude Code agent team: a project manager, five specialists and a reviewer](docs/cover.png)
 
-AVENOR is an open source team of Claude agents for building software. You talk to one manager. The manager questions weak ideas, plans the work and hands it to the right specialist: frontend, backend, database, security or deploy. A reviewer who did not write the code then tries to break it.
+AVENOR is an open source [Claude Code](https://code.claude.com/docs) plugin that gives you a software team of seven AI agents, led by a project manager. You talk to the manager, who questions weak ideas, plans the work, hands it to the right specialist (frontend, backend, database, security or deploy) and answers for the result. After a significant change, a reviewer who did not write the code tries to break it, as a QA engineer would.
 
-It works as a [Claude Code](https://code.claude.com/docs) plugin, or as a small app that runs on your own computer.
+It is for developers who want one multi-agent team they can talk to, not a folder of subagents to choose from. It also runs as a small app on your own computer.
 
 [العربية](README.ar.md)
 
