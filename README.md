@@ -1,8 +1,8 @@
-# AVENOR
+# AVENOR: a Claude Code agent team with a project manager
 
 **Many minds. One direction.**
 
-![AVENOR: a team of Claude agents with a manager, five specialists and a reviewer](docs/cover.png)
+![AVENOR, a Claude Code agent team: a project manager, five specialists and a reviewer](docs/cover.png)
 
 AVENOR is an open source team of Claude agents for building software. You talk to one manager. The manager questions weak ideas, plans the work and hands it to the right specialist: frontend, backend, database, security or deploy. A reviewer who did not write the code then tries to break it.
 
