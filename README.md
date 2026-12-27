@@ -59,18 +59,18 @@ In a normal session you can also call one member: `ask avenor:reviewer to check 
 
 ```bash
 git clone https://github.com/ashrafjr-n/avenor.git
-cd avenor
+cd avenor/app
 npm install
 cp .env.example .env
 ```
 
-Put your key in `.env`, then:
+Put your key in `app/.env`, then:
 
 ```bash
 npm start
 ```
 
-It opens in your browser and lists the projects that sit beside the `avenor` folder. To use another folder, set `OFFICE_PROJECTS` in `.env`. Tested on macOS. Linux should work but is not tested, and Windows is not supported.
+It opens in your browser and lists the projects that sit beside the `avenor` folder. To use another folder, set `OFFICE_PROJECTS` in `app/.env`. Tested on macOS. Linux should work but is not tested, and Windows is not supported.
 
 ![Settings: model, thinking and skills for each member](docs/settings.png)
 
@@ -95,7 +95,7 @@ Two pages the agents built from one Arabic sentence each, with no look described
 
 ## Make it yours
 
-`agents/` holds the members, `skills/` their skills, `skills/team-rules` the rules they share, `app/` the office. In the app you can change models, skills and instructions from Settings. Run the tests with `npm test`.
+`agents/` holds the members, `skills/` their skills, `skills/team-rules` the rules they share, `app/` the office. In the app you can change models, skills and instructions from Settings. Run the tests with `npm test` inside `app/`.
 
 ## Questions
 
