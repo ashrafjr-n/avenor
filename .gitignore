@@ -1,0 +1,6 @@
+node_modules/
+data/
+context/
+.env
+.claude/
+.DS_Store
