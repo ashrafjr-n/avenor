@@ -120,6 +120,15 @@ Not for small fixes, because every member has to read before it can work. It tri
 **When should I use something else?**
 For one-line fixes, plain Claude Code is enough. For dozens of agents working in parallel, or for models other than Claude, pick another tool.
 
+**How does it compare with Shura and Dev-Suite?**
+They solve different problems. This is from their own pages in December 2026, not from a benchmark.
+
+| | Best when |
+|---|---|
+| **AVENOR** | You want one small team on a project, with a manager who argues and a separate reviewer |
+| [Shura](https://github.com/mm0rsy/shura) | One goal spans several repositories, and each needs its own team |
+| [Dev-Suite](https://github.com/claude-dev-suite/claude-dev-suite) | You want a large library of agents and skills set up for your stack, or you also use Cursor, Copilot or Codex |
+
 **Does it work in Arabic?**
 Yes. The members answer in the language you write in, and the frontend member knows right to left layouts. The app's buttons are in English.
 
