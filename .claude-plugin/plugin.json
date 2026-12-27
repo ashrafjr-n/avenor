@@ -2,7 +2,7 @@
   "name": "avenor",
   "displayName": "AVENOR",
   "version": "1.0.1",
-  "description": "A Claude Code agent team led by a project manager who plans, delegates and can refuse a bad plan, with frontend, backend, database, security and deploy specialists and an independent reviewer. Includes the skills they work by.",
+  "description": "An agent team with a project manager who can refuse a bad plan, five specialists and a reviewer. Includes the skills they work by.",
   "author": {
     "name": "ashrafjr-n",
     "url": "https://github.com/ashrafjr-n"
