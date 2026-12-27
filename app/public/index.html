@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>AVENOR</title>
+<link rel="icon" href="/logo.svg">
+<link rel="manifest" href="/manifest.json" crossorigin="use-credentials">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="strip"><nav id="tabs" aria-label="Open sessions"></nav><button id="add" class="icon" type="button" aria-label="New session" title="New session"></button></div>
+<header id="brand"><img src="/logo.svg" alt="" width="32" height="20"><h1>AVENOR</h1></header>
+<main id="main">
+  <div id="session">
+    <section id="log" aria-live="polite" aria-label="Conversation" tabindex="0"></section>
+    <button id="down" class="icon" type="button" aria-label="Jump to latest" title="Jump to latest" hidden></button>
+    <div id="asks"></div>
+    <form id="composer">
+      <div id="menu" role="listbox" aria-label="Add context" hidden></div>
+      <div id="thumbs"></div>
+      <textarea id="text" rows="1" dir="auto" aria-label="Message"></textarea>
+      <div class="tools">
+        <button id="attach" class="icon" type="button" aria-label="Add context" title="Add context"></button>
+        <input id="file" type="file" multiple hidden>
+        <span id="where"></span>
+        <button id="stop" class="act" type="button" aria-label="Stop" title="Stop" hidden></button>
+        <button id="send" class="act" type="submit" aria-label="Send" title="Send"></button>
+      </div>
+    </form>
+  </div>
+  <div id="settings" hidden><nav id="sections" aria-label="Settings"></nav><section id="page"></section></div>
+</main>
+<aside id="side">
+  <nav id="team" aria-label="Team"></nav>
+  <section id="credit" aria-label="Usage"></section>
+</aside>
+<nav id="dock" aria-label="Menu"></nav>
+<section id="panel" aria-label="History" hidden></section>
+<div id="power" popover role="dialog"></div>
+<dialog id="confirm"></dialog>
+<div id="toast" role="status"></div>
+<script src="/marked.js"></script>
+<script src="/purify.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
