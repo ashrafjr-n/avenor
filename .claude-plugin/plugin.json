@@ -1,7 +1,7 @@
 {
   "name": "avenor",
   "displayName": "AVENOR",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A team of Claude agents for software work: a manager who can say no, five specialists and an independent reviewer. Includes the skills they work by.",
   "author": {
     "name": "ashrafjr-n",
