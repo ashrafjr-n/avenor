@@ -28,12 +28,12 @@ const resultText = (c) => (typeof c === 'string' ? c : (c || []).map((x) => (x.t
 
 // The office works with an API key only. Anthropic does not let other apps use a Claude subscription login; with one, use the plugin inside Claude Code.
 const KEEP = new Set(['ANTHROPIC_API_KEY', 'ANTHROPIC_BASE_URL']);
-const NO_KEY = 'No API key yet. Put ANTHROPIC_API_KEY in the .env file, then run npm start again.';
+const NO_KEY = 'No API key yet. Put ANTHROPIC_API_KEY in app/.env, then run npm start again.';
 export const hasKey = () => !!process.env.ANTHROPIC_API_KEY;
 function cleanEnv() {
   const env = Object.fromEntries(Object.entries(process.env).filter(([k]) => KEEP.has(k) || !/^(CLAUDE|ANTHROPIC)/.test(k)));
   env.ENABLE_CLAUDEAI_MCP_SERVERS = 'false'; // the owner's Gmail and documents are not the team's business
-  env.PATH = `${path.join(OFFICE, 'node_modules/.bin')}:${env.PATH}`; // playwright-cli
+  env.PATH = `${path.join(OFFICE, 'app/node_modules/.bin')}:${env.PATH}`; // playwright-cli
   return env;
 }
 
@@ -88,7 +88,7 @@ async function start(chat, agent, message) {
 
 function friendly(err) {
   const m = String(err?.message || err);
-  if (/login|auth|401|credential/i.test(m)) return 'Anthropic refused the API key. Check ANTHROPIC_API_KEY in the .env file, then run npm start again.';
+  if (/login|auth|401|credential/i.test(m)) return 'Anthropic refused the API key. Check ANTHROPIC_API_KEY in app/.env, then run npm start again.';
   if (/No conversation found/i.test(m)) return 'Claude no longer has this conversation. Start a new session.';
   return `Something went wrong: ${cut(m, 300)}`;
 }

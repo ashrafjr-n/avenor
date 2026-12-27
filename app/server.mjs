@@ -14,7 +14,7 @@ const ORIGIN = `http://${HOST}:${PORT}`;
 const MAC = process.platform === 'darwin';
 const IDLE_MS = 30 * 60 * 1000;
 const PUBLIC = path.join(OFFICE, 'app', 'public');
-const MOD = path.join(OFFICE, 'node_modules');
+const MOD = path.join(OFFICE, 'app', 'node_modules');
 const ASSETS = {
   '/': [path.join(PUBLIC, 'index.html'), 'text/html; charset=utf-8'],
   '/app.js': [path.join(PUBLIC, 'app.js'), 'text/javascript; charset=utf-8'],
@@ -190,7 +190,7 @@ server.listen(PORT, HOST, () => {
   console.log(`office ready on ${ORIGIN}`);
   if (!process.argv.includes('--open')) return;
   const link = `${ORIGIN}/open?k=${TOKEN}`; console.log(`\nOpen this link, it is your key to the office:\n${link}\n`);
-  if (!runner.hasKey()) console.log('No ANTHROPIC_API_KEY found. Copy .env.example to .env and add your key.');
+  if (!runner.hasKey()) console.log('No ANTHROPIC_API_KEY found. In the app folder, copy .env.example to .env and add your key.');
   execFile(MAC ? '/usr/bin/open' : 'xdg-open', [link], () => {}); // no browser found: the link above is enough
 });
 const bye = () => { runner.stopAll(); setTimeout(() => process.exit(0), 300); };

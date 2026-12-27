@@ -1,15 +1,15 @@
 {
   "name": "avenor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "A team of Claude agents for software work: a manager who can say no, five specialists and an independent reviewer. With a local app to work with them.",
   "license": "MIT",
   "engines": { "node": ">=22.9" },
   "scripts": {
-    "start": "node --env-file-if-exists=.env app/server.mjs --open",
-    "test": "node --test app/security.test.mjs",
-    "app": "./app/make-app.sh"
+    "start": "node --env-file-if-exists=.env server.mjs --open",
+    "test": "node --test security.test.mjs",
+    "app": "./make-app.sh"
   },
   "dependencies": {
     "@anthropic-ai/claude-agent-sdk": "^0.3.358",
